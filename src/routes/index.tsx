@@ -155,16 +155,6 @@ function Hero() {
       />
       <div
         aria-hidden
-        className="absolute -left-32 top-10 size-[28rem] rounded-full blur-3xl"
-        style={{ background: "oklch(0.74 0.128 196 / 0.22)" }}
-      />
-      <div
-        aria-hidden
-        className="absolute -right-24 bottom-[-10rem] size-[32rem] rounded-full blur-3xl"
-        style={{ background: "oklch(0.45 0.1 250 / 0.35)" }}
-      />
-      <div
-        aria-hidden
         className="absolute inset-x-0 bottom-0 h-32"
         style={{
           background:
@@ -201,7 +191,7 @@ function Hero() {
             <a
               href="#pricing"
               className="group inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-accent-foreground transition-transform hover:-translate-y-0.5"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-glow)" }}
+              style={{ background: "var(--gradient-accent)" }}
             >
               Scan your first receipt
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
@@ -233,11 +223,6 @@ function Hero() {
           </dl>
         </div>
         <div className="relative">
-          <div
-            aria-hidden
-            className="absolute -inset-6 rounded-[2rem] opacity-40 blur-2xl"
-            style={{ background: "var(--gradient-accent)" }}
-          />
           <div className="relative z-10">
             <HeroCard />
           </div>
@@ -375,11 +360,6 @@ function Features() {
               />
             </div>
             <div className="p-7">
-            <div
-              aria-hidden
-              className="absolute -right-16 -top-16 size-40 rounded-full opacity-0 blur-3xl transition-opacity duration-300 group-hover:opacity-40"
-              style={{ background: "var(--gradient-accent)" }}
-            />
             <span className="relative inline-flex size-12 items-center justify-center rounded-xl bg-accent/12 text-accent">
               <f.icon className="size-6" />
             </span>
@@ -644,11 +624,6 @@ function CTA() {
         className="relative overflow-hidden rounded-3xl px-8 py-16 text-center text-primary-foreground"
         style={{ background: "var(--gradient-hero)", boxShadow: "var(--shadow-elevated)" }}
       >
-        <div
-          aria-hidden
-          className="absolute -right-20 -top-24 size-72 rounded-full blur-3xl"
-          style={{ background: "oklch(0.74 0.128 196 / 0.3)" }}
-        />
         <h2 className="relative text-3xl font-semibold md:text-4xl" style={heading}>
           Stop guessing what you can afford.
         </h2>
@@ -659,7 +634,7 @@ function CTA() {
         <a
           href="#pricing"
           className="group relative mt-8 inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold text-accent-foreground transition-transform hover:-translate-y-0.5"
-          style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-glow)" }}
+          style={{ background: "var(--gradient-accent)" }}
         >
           Get started free
           <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
